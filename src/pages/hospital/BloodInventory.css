@@ -1,0 +1,53 @@
+.blood-inventory {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.inventory-header {
+  background: linear-gradient(135deg, #8e44ad 0%, #6c3483 100%);
+  border-radius: 16px;
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.inventory-card {
+  border-radius: 12px !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08) !important;
+  border: none !important;
+  height: 100%;
+}
+
+.stock-overview {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.stock-item {
+  display: grid;
+  grid-template-columns: 48px 1fr 80px;
+  align-items: center;
+  gap: 12px;
+}
+
+.stock-bg-badge {
+  color: #fff;
+  font-weight: bold;
+  font-size: 13px;
+  padding: 4px 6px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.stock-progress-section {
+  flex: 1;
+}
+
+.stock-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}

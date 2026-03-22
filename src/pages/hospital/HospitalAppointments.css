@@ -1,0 +1,39 @@
+.hospital-appointments {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.ha-banner {
+  background: linear-gradient(135deg, #8e44ad 0%, #6c3483 100%);
+  border-radius: 16px;
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.ha-stat-card {
+  border-radius: 12px !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08) !important;
+  border: none !important;
+}
+
+.ha-card {
+  border-radius: 12px !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08) !important;
+  border: none !important;
+}
+/* ```
+
+---
+
+## ✅ Test Flow
+```
+1. Login as HOSPITAL_ADMIN
+2. Hospital Dashboard   → /hospital/dashboard
+3. Register hospital    → /hospital/profile
+4. Update inventory     → /hospital/inventory
+5. View requests        → /hospital/requests
+6. Fulfill a request    → Click Fulfill button
+7. View appointments    → /hospital/appointments
+8. Complete appointment → Click Complete button */

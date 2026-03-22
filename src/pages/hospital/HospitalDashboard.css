@@ -1,0 +1,125 @@
+.hospital-dashboard {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.hospital-loading,
+.hospital-no-profile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.no-profile-card {
+  text-align: center;
+  padding: 48px;
+  border-radius: 16px;
+  max-width: 400px;
+}
+
+/* ── Banner ── */
+.hospital-banner {
+  background: linear-gradient(135deg, #8e44ad 0%, #6c3483 100%);
+  border-radius: 16px;
+  padding: 28px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hospital-banner-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* ── Stat Cards ── */
+.hospital-stat-card {
+  border-radius: 12px !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08) !important;
+  border: none !important;
+}
+
+/* ── Main Cards ── */
+.hospital-card {
+  border-radius: 12px !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08) !important;
+  border: none !important;
+  height: 100%;
+}
+
+/* ── Inventory ── */
+.inventory-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.inventory-item {
+  display: grid;
+  grid-template-columns: 48px 1fr auto;
+  align-items: center;
+  gap: 12px;
+}
+
+.inventory-bg-label {
+  color: #fff;
+  font-weight: bold;
+  font-size: 13px;
+  padding: 4px 6px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.inventory-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+/* ── Request List ── */
+.request-list-item {
+  padding: 10px 0 !important;
+  border-bottom: 1px solid #f5f5f5 !important;
+}
+
+.request-item-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+}
+
+.request-item-top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+/* ── Upcoming Appointments ── */
+.upcoming-appt-card {
+  padding: 14px;
+  background: #f5eef8;
+  border-radius: 10px;
+  border: 1px solid #d7bde2;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.upcoming-appt-top {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+@media (max-width: 768px) {
+  .hospital-banner {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,70 @@
+.my-appointments {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ── Banner ── */
+.appointments-banner {
+  background: linear-gradient(135deg, #2980b9 0%, #1a5276 100%);
+  border-radius: 16px;
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.appointments-banner-icon {
+  font-size: 48px;
+  color: #fff;
+}
+
+/* ── Stat Cards ── */
+.appt-stat-card {
+  border-radius: 12px !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08) !important;
+  border: none !important;
+}
+
+/* ── Main Card ── */
+.appt-card {
+  border-radius: 12px !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08) !important;
+  border: none !important;
+}
+
+/* ── Upcoming Appointments ── */
+.upcoming-appt-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: #f0f7ff;
+  border-radius: 10px;
+  border: 1px solid #d6eaf8;
+  margin-bottom: 12px;
+}
+
+.upcoming-appt-left {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.upcoming-appt-date {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.upcoming-appt-details {
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .upcoming-appt-item {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+}

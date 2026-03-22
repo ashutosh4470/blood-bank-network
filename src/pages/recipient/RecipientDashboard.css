@@ -1,0 +1,94 @@
+.recipient-dashboard {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.recipient-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+/* ── Banner ── */
+.recipient-banner {
+  background: linear-gradient(135deg, #C0392B 0%, #922B21 100%);
+  border-radius: 16px;
+  padding: 28px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.recipient-banner-left {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* ── Stat Cards ── */
+.recipient-stat-card {
+  border-radius: 12px !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08) !important;
+  border: none !important;
+}
+
+/* ── Main Cards ── */
+.recipient-card {
+  border-radius: 12px !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08) !important;
+  border: none !important;
+  height: 100%;
+}
+
+/* ── Request List ── */
+.request-list-item {
+  padding: 12px 0 !important;
+  border-bottom: 1px solid #f5f5f5 !important;
+}
+
+.request-list-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.request-list-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.request-list-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.request-blood-group {
+  color: #fff;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 2px 10px;
+  border-radius: 6px;
+}
+
+/* ── Notification List ── */
+.notif-list-item {
+  padding: 10px 0 !important;
+  border-bottom: 1px solid #f5f5f5 !important;
+}
+
+.notif-list-content {
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .recipient-banner {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+}

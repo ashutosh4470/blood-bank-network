@@ -1,0 +1,70 @@
+.donation-history {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ── Banner ── */
+.history-banner {
+  background: linear-gradient(135deg, #C0392B 0%, #922B21 100%);
+  border-radius: 16px;
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.history-banner-icon {
+  font-size: 48px;
+  color: #fff;
+}
+
+/* ── Stat Cards ── */
+.history-stat-card {
+  border-radius: 12px !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08) !important;
+  border: none !important;
+}
+
+/* ── Main Cards ── */
+.history-card {
+  border-radius: 12px !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08) !important;
+  border: none !important;
+}
+
+/* ── Badges ── */
+.badges-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.badge-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #fafafa;
+  border-radius: 10px;
+  border: 1px solid #f0f0f0;
+}
+
+.badge-emoji {
+  font-size: 32px;
+}
+
+/* ── Badge Milestones ── */
+.badges-progress {
+  padding: 4px 0;
+}
+
+.badge-milestone {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  background: #fafafa;
+  font-size: 22px;
+}

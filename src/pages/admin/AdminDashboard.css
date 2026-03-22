@@ -1,0 +1,108 @@
+.admin-dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.admin-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+/* ── Banner ── */
+.admin-banner {
+  background: linear-gradient(135deg, #2c3e50 0%, #1a252f 100%);
+  border-radius: 16px;
+  padding: 28px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ── Stat Cards ── */
+.admin-stat-card {
+  border-radius: 12px !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08) !important;
+  border: none !important;
+}
+
+/* ── Main Cards ── */
+.admin-card {
+  border-radius: 12px !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08) !important;
+  border: none !important;
+  height: 100%;
+}
+
+/* ── Charts ── */
+.chart-container {
+  max-width: 220px;
+  margin: 0 auto;
+  padding: 16px 0;
+}
+
+.chart-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+/* ── Hospital Stats ── */
+.hospital-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hospital-stat-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  border-radius: 10px;
+}
+
+.hospital-stat-item.verified {
+  background: #eafaf1;
+  border: 1px solid #a9dfbf;
+}
+
+.hospital-stat-item.pending {
+  background: #fef5e7;
+  border: 1px solid #f9e4b7;
+}
+
+/* ── Hospital Avatar ── */
+.hospital-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #8e44ad;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .admin-banner {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+}

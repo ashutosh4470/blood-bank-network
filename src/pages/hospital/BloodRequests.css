@@ -1,0 +1,25 @@
+.blood-requests {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.blood-requests-banner {
+  background: linear-gradient(135deg, #C0392B 0%, #922B21 100%);
+  border-radius: 16px;
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.br-stat-card {
+  border-radius: 12px !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08) !important;
+  border: none !important;
+}
+
+.br-card {
+  border-radius: 12px !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08) !important;
+  border: none !important;
+}

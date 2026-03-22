@@ -1,0 +1,86 @@
+.create-request {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ── Banner ── */
+.create-request-banner {
+  background: linear-gradient(135deg, #C0392B 0%, #922B21 100%);
+  border-radius: 16px;
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+/* ── Card ── */
+.create-request-card {
+  border-radius: 16px !important;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.08) !important;
+  border: none !important;
+}
+
+/* ── Location Presets ── */
+.location-presets {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: -8px;
+  margin-bottom: 16px;
+}
+
+/* ── Actions ── */
+.create-request-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #f0f0f0;
+}
+
+/* ── Success ── */
+.success-card {
+  border-radius: 16px !important;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.08) !important;
+  border: none !important;
+}
+
+.success-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 32px 16px;
+}
+
+.success-icon {
+  font-size: 80px;
+  margin-bottom: 16px;
+}
+
+.success-details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin: 24px 0;
+  padding: 24px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  width: 100%;
+}
+
+.success-detail-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.success-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
