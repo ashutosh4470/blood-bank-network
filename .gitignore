@@ -1,0 +1,28 @@
+# ── Maven Build ──
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# ── Eclipse IDE ──
+.classpath
+.project
+.settings/
+.factorypath
+bin/
+
+# ── Spring Boot Secrets ──
+src/main/resources/application-local.properties
+
+# ── Environment / Secrets ──
+*.env
+.env
+
+# ── Logs ──
+*.log
+logs/
+
+# ── OS Files ──
+.DS_Store
+Thumbs.db
